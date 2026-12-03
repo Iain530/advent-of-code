@@ -71,3 +71,11 @@ def is_in_grid(coord, grid):
 
 def add(v1: Vector, v2: Vector) -> Vector:
     return tuple(a + b for a, b in zip(v1, v2))
+
+
+def subtract(v1: Vector, v2: Vector) -> Vector:
+    return tuple(a - b for a, b in zip(v1, v2))
+
+def rot90(v: Vector) -> Vector:
+    x, y = v
+    return (-y, x)
